@@ -11,8 +11,6 @@ public interface Book extends BookKernel {
      *            The book which is compared to this to check if they are the
      *            same.
      * @return true iff {@code book} is the same as this.
-     *
-     * @requires book.title != null && this.title != null
      */
     boolean sameBook(Book book);
 
@@ -25,8 +23,6 @@ public interface Book extends BookKernel {
      *            same author
      *
      * @return true iff {@code book} has the same author as this
-     *
-     * @requires book.author != null && this.author != null
      */
     boolean sameAuthor(Book book);
 
@@ -39,8 +35,6 @@ public interface Book extends BookKernel {
      *            same genre
      *
      * @return true iff {@code book} has the same genre as this
-     *
-     * @requires book.genre != null && this.genre != null
      */
     boolean sameGenre(Book book);
 
@@ -50,7 +44,6 @@ public interface Book extends BookKernel {
      * @param date
      *            The date the book was finished on
      * @updates this.status && this.dateRead
-     * @requires date != null
      * @ensures this.status == READ && this.dateRead = date
      */
     void markRead(int date);

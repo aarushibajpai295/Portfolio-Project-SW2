@@ -100,6 +100,8 @@ public class Book1L extends BookSecondary {
         this.title = localSource.title;
         this.author = localSource.author;
         this.genre = localSource.genre;
+
+        source.clear();
     }
 
     @Override
@@ -116,73 +118,36 @@ public class Book1L extends BookSecondary {
      * Kernel Methods.
      */
 
-    /**
-     * This method returns the title of a book.
-     *
-     * @return titleOfBook this is the title of the book as a string
-     */
     @Override
     public final String title() {
         String titleOfBook = this.title;
         return titleOfBook;
     }
 
-    /**
-     * This method returns the author of a book.
-     *
-     * @return authorOfBook this is the author of the book as a string
-     */
     @Override
     public final String author() {
         String authorOfBook = this.author;
         return authorOfBook;
     }
 
-    /**
-     * This method returns the genre of a book.
-     *
-     * @return genreOfBook this is the genre of the book as a string
-     */
     @Override
     public final String genre() {
         String genreOfBook = this.genre;
         return genreOfBook;
     }
 
-    /**
-     * Reports the status of this, whether it is read, want to read, or
-     * currently reading ans returns it.
-     *
-     * @return the status of this
-     * @requires status = this.status
-     */
     @Override
     public final Status status() {
         Status statusOfBook = this.status;
         return statusOfBook;
     }
 
-    /**
-     * Reports the date read of this and returns it as an int.
-     *
-     * @return the read date of this
-     * @requires dateRead = this.dateRead
-     */
     @Override
     public final int dateRead() {
         int readDate = this.dateRead;
         return readDate;
     }
 
-    /**
-     * Changes the status of this to {@code s}.
-     *
-     * @param s
-     *            The status which replaces the current status of the book
-     * @updates this.status
-     * @requires s != null
-     * @ensures this.status = s
-     */
     @Override
     public final void setStatus(Status s) {
         this.status = s;
@@ -191,15 +156,6 @@ public class Book1L extends BookSecondary {
         }
     }
 
-    /**
-     * Sets the date read of this to {@code date}.
-     *
-     * @param date
-     *            the date which is the book is finished on in YYYYMMDD format.
-     * @updates this.dateRead
-     * @requires date != null
-     * @ensures this.dateRead = date
-     */
     @Override
     public final void setDateRead(int date) {
         this.dateRead = date;
