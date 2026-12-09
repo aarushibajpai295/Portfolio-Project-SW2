@@ -1,3 +1,5 @@
+import java.time.LocalDate;
+
 /**
  * Layered implementation of BookSecondary.
  */
@@ -22,7 +24,7 @@ public abstract class BookSecondary implements Book {
     }
 
     @Override
-    public final void markRead(int date) {
+    public final void markRead(LocalDate date) {
         this.setStatus(Status.READ);
         this.setDateRead(date);
     }
@@ -76,5 +78,12 @@ public abstract class BookSecondary implements Book {
         }
         result += "]";
         return result;
+    }
+
+    @Override
+    public final int hashCode() {
+        String titleOfBook = this.title();
+        int num = titleOfBook.hashCode();
+        return num;
     }
 }

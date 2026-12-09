@@ -1,5 +1,7 @@
 
 //import components.BookComponent;
+import java.time.LocalDate;
+
 import components.standard.Standard;
 
 /**
@@ -58,7 +60,7 @@ public interface BookKernel extends Standard<Book> {
      * @return the read date of this
      * @requires dateRead = this.dateRead
      */
-    int dateRead();
+    LocalDate dateRead();
 
     /**
      * Changes the status of this to {@code s}.
@@ -80,5 +82,5 @@ public interface BookKernel extends Standard<Book> {
      * @requires date != null
      * @ensures this.dateRead = date
      */
-    void setDateRead(int date);
+    void setDateRead(LocalDate date);
 }

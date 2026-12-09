@@ -1,3 +1,5 @@
+import java.time.LocalDate;
+
 /**
  * {@code BookComponent} represented as a {@code String} with implementations of
  * primary methods.
@@ -35,7 +37,7 @@ public class Book1L extends BookSecondary {
     /**
      * Representation of {@code} this.genre.
      */
-    private int dateRead;
+    private LocalDate dateRead;
     /**
      * Representation of {@code} this.isbnCode.
      */
@@ -48,7 +50,7 @@ public class Book1L extends BookSecondary {
         this.title = "";
         this.author = "";
         this.genre = "";
-        this.dateRead = 0;
+        this.dateRead = null;
         this.status = Status.NOT_IN_LIST;
     }
 
@@ -73,7 +75,7 @@ public class Book1L extends BookSecondary {
      * @param status
      *            the {@code status} to initialize from
      */
-    public Book1L(String title, String author, String genre, int dateRead,
+    public Book1L(String title, String author, String genre, LocalDate dateRead,
             Status status) {
 
         this.createNewRep();
@@ -143,8 +145,8 @@ public class Book1L extends BookSecondary {
     }
 
     @Override
-    public final int dateRead() {
-        int readDate = this.dateRead;
+    public final LocalDate dateRead() {
+        LocalDate readDate = this.dateRead;
         return readDate;
     }
 
@@ -152,12 +154,12 @@ public class Book1L extends BookSecondary {
     public final void setStatus(Status s) {
         this.status = s;
         if (s != Status.READ) {
-            this.dateRead = 0;
+            this.dateRead = null;
         }
     }
 
     @Override
-    public final void setDateRead(int date) {
+    public final void setDateRead(LocalDate date) {
         this.dateRead = date;
     }
 }

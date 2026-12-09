@@ -1,3 +1,4 @@
+import java.time.LocalDate;
 
 /**
  * {@code BookComponentKernel} enhanced with secondary emthods.
@@ -46,7 +47,7 @@ public interface Book extends BookKernel {
      * @updates this.status && this.dateRead
      * @ensures this.status == READ && this.dateRead = date
      */
-    void markRead(int date);
+    void markRead(LocalDate date);
 
     /**
      * Marks this as want to read by changing its status.

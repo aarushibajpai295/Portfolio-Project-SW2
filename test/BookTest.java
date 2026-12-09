@@ -1,5 +1,7 @@
 import static org.junit.Assert.assertEquals;
 
+import java.time.LocalDate;
+
 import org.junit.Test;
 
 /**
@@ -34,7 +36,7 @@ public class BookTest {
          */
         @Test
         public void testTitleOne1() {
-                Book book = new Book1L("Babel", "R.F. Kuang", "Fantasy", 0,
+                Book book = new Book1L("Babel", "R.F. Kuang", "Fantasy", null,
                                 Book.Status.WANT_TO_READ);
 
                 String titleBook = book.title();
@@ -48,7 +50,8 @@ public class BookTest {
          */
         @Test
         public void testTitleOne2() {
-                final int date = 20260531;
+                String dateFormat = "2026-05-31";
+                LocalDate date = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Katabasis", "R.F. Kuang", "Fantasy",
                                 date, Book.Status.READ);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
@@ -66,9 +69,11 @@ public class BookTest {
         @Test
         public void testTitleTwo1() {
                 Book book = new Book1L("Morning Star", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.WANT_TO_READ);
+                                "Science-Fiction", null,
+                                Book.Status.WANT_TO_READ);
                 Book bookExpected = new Book1L("Morning Star", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.WANT_TO_READ);
+                                "Science-Fiction", null,
+                                Book.Status.WANT_TO_READ);
 
                 String titleBook = book.title();
 
@@ -81,7 +86,8 @@ public class BookTest {
          */
         @Test
         public void testTitleTwo2() {
-                final int date = 20260907;
+                String dateFormat = "2026-05-31";
+                LocalDate date = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Morning Star", "Pierce Brown",
                                 "Science-Fiction", date, Book.Status.READ);
                 Book bookExpected = new Book1L("Morning Star", "Pierce Brown",
@@ -98,7 +104,8 @@ public class BookTest {
          */
         @Test
         public void testTitleMult1() {
-                final int date = 20260531;
+                String dateFormat = "2026-05-31";
+                LocalDate date = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Words Of Radiance", "Brandon Sanderson",
                                 "Fantasy", date, Book.Status.READ);
                 Book bookExpected = new Book1L("Words Of Radiance",
@@ -116,7 +123,8 @@ public class BookTest {
          */
         @Test
         public void testTitleMult2() {
-                final int date = 20260905;
+                String dateFormat = "2026-05-31";
+                LocalDate date = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Your Name in The Sand", "Ann Liang",
                                 "Romance", date, Book.Status.WANT_TO_READ);
                 Book bookExpected = new Book1L("Your Name in The Sand",
@@ -139,9 +147,11 @@ public class BookTest {
         @Test
         public void testAuthor1() {
                 Book book = new Book1L("Morning Star", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.WANT_TO_READ);
+                                "Science-Fiction", null,
+                                Book.Status.WANT_TO_READ);
                 Book bookExpected = new Book1L("Morning Star", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.WANT_TO_READ);
+                                "Science-Fiction", null,
+                                Book.Status.WANT_TO_READ);
 
                 String authorBook = book.author();
 
@@ -154,7 +164,8 @@ public class BookTest {
          */
         @Test
         public void testAuthor2() {
-                final int date = 20260531;
+                String dateFormat = "2026-05-31";
+                LocalDate date = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Katabasis", "R.F. Kuang", "Fantasy",
                                 date, Book.Status.READ);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
@@ -172,9 +183,9 @@ public class BookTest {
         @Test
         public void testAuthor3() {
                 Book book = new Book1L("All In", "Jennifer Lynn Barnes",
-                                "Mystery", 0, Book.Status.WANT_TO_READ);
+                                "Mystery", null, Book.Status.WANT_TO_READ);
                 Book bookExpected = new Book1L("All In", "Jennifer Lynn Barnes",
-                                "Mystery", 0, Book.Status.WANT_TO_READ);
+                                "Mystery", null, Book.Status.WANT_TO_READ);
 
                 String authorBook = book.author();
 
@@ -192,9 +203,11 @@ public class BookTest {
         @Test
         public void testGenre1() {
                 Book book = new Book1L("Morning Star", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.WANT_TO_READ);
+                                "Science-Fiction", null,
+                                Book.Status.WANT_TO_READ);
                 Book bookExpected = new Book1L("Morning Star", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.WANT_TO_READ);
+                                "Science-Fiction", null,
+                                Book.Status.WANT_TO_READ);
 
                 String genreBook = book.genre();
 
@@ -207,7 +220,8 @@ public class BookTest {
          */
         @Test
         public void testGenre2() {
-                final int date = 20260531;
+                String dateFormat = "2026-05-31";
+                LocalDate date = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Katabasis", "R.F. Kuang", "Fantasy",
                                 date, Book.Status.READ);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
@@ -224,7 +238,8 @@ public class BookTest {
          */
         @Test
         public void testGenre3() {
-                final int date = 20250328;
+                String dateFormat = "2026-05-31";
+                LocalDate date = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Between the Shades of Gray",
                                 "Ruta Sepetys", "Historical Fiction", date,
                                 Book.Status.READ);
@@ -248,7 +263,7 @@ public class BookTest {
         @Test
         public void testStatus1() {
                 Book book = new Book1L("Morning Star", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.READING);
+                                "Science-Fiction", null, Book.Status.READING);
 
                 Book.Status bookStatus = book.status();
 
@@ -260,7 +275,8 @@ public class BookTest {
          */
         @Test
         public void testStatus2() {
-                final int date = 20260531;
+                String dateFormat = "2026-05-31";
+                LocalDate date = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Katabasis", "R.F. Kuang", "Fantasy",
                                 date, Book.Status.READ);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
@@ -278,9 +294,9 @@ public class BookTest {
         @Test
         public void testStatus3() {
                 Book book = new Book1L("All In", "Jennifer Lynn Barnes",
-                                "Mystery", 0, Book.Status.WANT_TO_READ);
+                                "Mystery", null, Book.Status.WANT_TO_READ);
                 Book bookExpected = new Book1L("All In", "Jennifer Lynn Barnes",
-                                "Mystery", 0, Book.Status.WANT_TO_READ);
+                                "Mystery", null, Book.Status.WANT_TO_READ);
 
                 Book.Status bookStatus = book.status();
 
@@ -294,10 +310,10 @@ public class BookTest {
         @Test
         public void testStatus4() {
                 Book book = new Book1L("Glorious Rivals",
-                                "Jennifer Lynn Barnes", "Mystery", 0,
+                                "Jennifer Lynn Barnes", "Mystery", null,
                                 Book.Status.NOT_IN_LIST);
                 Book bookExpected = new Book1L("Glorious Rivals",
-                                "Jennifer Lynn Barnes", "Mystery", 0,
+                                "Jennifer Lynn Barnes", "Mystery", null,
                                 Book.Status.NOT_IN_LIST);
 
                 Book.Status bookStatus = book.status();
@@ -315,13 +331,14 @@ public class BookTest {
          */
         @Test
         public void testDate1() {
-                final int date = 20260531;
+                String dateFormat = "2026-05-31";
+                LocalDate date = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Katabasis", "R.F. Kuang", "Fantasy",
                                 date, Book.Status.READ);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
                                 "Fantasy", date, Book.Status.READ);
 
-                int dateActual = book.dateRead();
+                LocalDate dateActual = book.dateRead();
 
                 assertEquals(date, dateActual);
                 assertEquals(bookExpected, book);
@@ -334,13 +351,13 @@ public class BookTest {
         @Test
         public void testDate2() {
                 Book book = new Book1L("All In", "Jennifer Lynn Barnes",
-                                "Mystery", 0, Book.Status.WANT_TO_READ);
+                                "Mystery", null, Book.Status.WANT_TO_READ);
                 Book bookExpected = new Book1L("All In", "Jennifer Lynn Barnes",
-                                "Mystery", 0, Book.Status.WANT_TO_READ);
+                                "Mystery", null, Book.Status.WANT_TO_READ);
 
-                int dateActual = book.dateRead();
+                LocalDate dateActual = book.dateRead();
 
-                assertEquals(0, dateActual);
+                assertEquals(null, dateActual);
                 assertEquals(bookExpected, book);
         }
 
@@ -350,15 +367,15 @@ public class BookTest {
         @Test
         public void testDate3() {
                 Book book = new Book1L("Glorious Rivals",
-                                "Jennifer Lynn Barnes", "Mystery", 0,
+                                "Jennifer Lynn Barnes", "Mystery", null,
                                 Book.Status.NOT_IN_LIST);
                 Book bookExpected = new Book1L("Glorious Rivals",
-                                "Jennifer Lynn Barnes", "Mystery", 0,
+                                "Jennifer Lynn Barnes", "Mystery", null,
                                 Book.Status.NOT_IN_LIST);
 
-                int dateActual = book.dateRead();
+                LocalDate dateActual = book.dateRead();
 
-                assertEquals(0, dateActual);
+                assertEquals(null, dateActual);
                 assertEquals(bookExpected, book);
         }
 
@@ -368,15 +385,15 @@ public class BookTest {
         @Test
         public void testDate4() {
                 Book book = new Book1L("Glorious Rivals",
-                                "Jennifer Lynn Barnes", "Mystery", 0,
+                                "Jennifer Lynn Barnes", "Mystery", null,
                                 Book.Status.READING);
                 Book bookExpected = new Book1L("Glorious Rivals",
-                                "Jennifer Lynn Barnes", "Mystery", 0,
+                                "Jennifer Lynn Barnes", "Mystery", null,
                                 Book.Status.READING);
 
-                int dateActual = book.dateRead();
+                LocalDate dateActual = book.dateRead();
 
-                assertEquals(0, dateActual);
+                assertEquals(null, dateActual);
                 assertEquals(bookExpected, book);
         }
 
@@ -390,10 +407,10 @@ public class BookTest {
          */
         @Test
         public void testsetStatus1() {
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.NOT_IN_LIST);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.NOT_IN_LIST);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.WANT_TO_READ);
+                                "Fantasy", null, Book.Status.WANT_TO_READ);
 
                 book.setStatus(Book.Status.WANT_TO_READ);
 
@@ -407,10 +424,10 @@ public class BookTest {
          */
         @Test
         public void testsetStatus2() {
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.NOT_IN_LIST);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.NOT_IN_LIST);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.READING);
+                                "Fantasy", null, Book.Status.READING);
 
                 book.setStatus(Book.Status.READING);
 
@@ -423,10 +440,10 @@ public class BookTest {
          */
         @Test
         public void testsetStatus3() {
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.NOT_IN_LIST);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.NOT_IN_LIST);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.READ);
+                                "Fantasy", null, Book.Status.READ);
 
                 book.setStatus(Book.Status.READ);
 
@@ -439,10 +456,10 @@ public class BookTest {
          */
         @Test
         public void testsetStatus4() {
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.WANT_TO_READ);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.WANT_TO_READ);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.NOT_IN_LIST);
+                                "Fantasy", null, Book.Status.NOT_IN_LIST);
 
                 book.setStatus(Book.Status.NOT_IN_LIST);
 
@@ -456,10 +473,10 @@ public class BookTest {
          */
         @Test
         public void testsetStatus5() {
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.READING);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.READING);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.NOT_IN_LIST);
+                                "Fantasy", null, Book.Status.NOT_IN_LIST);
 
                 book.setStatus(Book.Status.NOT_IN_LIST);
 
@@ -477,9 +494,10 @@ public class BookTest {
          */
         @Test
         public void testsetDate1() {
-                final int dateRead = 20260814;
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.READ);
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.READ);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
                                 "Fantasy", dateRead, Book.Status.READ);
 
@@ -494,9 +512,10 @@ public class BookTest {
          */
         @Test
         public void testsetDate2() {
-                final int dateRead = 20260814;
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.READ);
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.READ);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
                                 "Fantasy", dateRead, Book.Status.READ);
 
@@ -511,9 +530,10 @@ public class BookTest {
          */
         @Test
         public void testsetDate3() {
-                final int dateRead = 20260814;
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.READ);
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.READ);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
                                 "Fantasy", dateRead, Book.Status.READ);
 
@@ -528,9 +548,10 @@ public class BookTest {
          */
         @Test
         public void testsetDate4() {
-                final int dateRead = 20260814;
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.READ);
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.READ);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
                                 "Fantasy", dateRead, Book.Status.READ);
 
@@ -552,10 +573,10 @@ public class BookTest {
          */
         @Test
         public void testsameBook1() {
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.READING);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.READING);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.READING);
+                                "Fantasy", null, Book.Status.READING);
 
                 boolean same = book.sameBook(bookExpected);
 
@@ -568,10 +589,10 @@ public class BookTest {
          */
         @Test
         public void testsameBook2() {
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.READING);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.READING);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.READING);
+                                "Fantasy", null, Book.Status.READING);
 
                 boolean same = book.sameBook(bookExpected);
 
@@ -584,7 +605,8 @@ public class BookTest {
          */
         @Test
         public void testsameBook3() {
-                final int dateRead = 20260814;
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
                                 dateRead, Book.Status.READ);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
@@ -601,7 +623,8 @@ public class BookTest {
          */
         @Test
         public void testsameBook4() {
-                final int dateRead = 20260814;
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
                                 dateRead, Book.Status.READ);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
@@ -622,10 +645,10 @@ public class BookTest {
          */
         @Test
         public void testsameAuthor1() {
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.READING);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.READING);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.READING);
+                                "Fantasy", null, Book.Status.READING);
 
                 boolean same = book.sameAuthor(bookExpected);
 
@@ -638,10 +661,10 @@ public class BookTest {
          */
         @Test
         public void testsameAuthor2() {
-                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.READING);
+                Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.READING);
                 Book bookExpected = new Book1L("Morning Star", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.READING);
+                                "Science-Fiction", null, Book.Status.READING);
 
                 boolean same = book.sameAuthor(bookExpected);
 
@@ -654,7 +677,8 @@ public class BookTest {
          */
         @Test
         public void testsameAuthor3() {
-                final int dateRead = 20260814;
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
                                 dateRead, Book.Status.READ);
                 Book bookExpected = new Book1L("Poppy War", "R.F. Kuang",
@@ -671,7 +695,8 @@ public class BookTest {
          */
         @Test
         public void testsameAuthor4() {
-                final int dateRead = 20260814;
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Knave and The Moon", "Rachel Gilig",
                                 "Fantasy", dateRead, Book.Status.READ);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
@@ -693,9 +718,9 @@ public class BookTest {
         @Test
         public void testsameGenre1() {
                 Book book = new Book1L("Knave and The Moon", "Rachel Gilig",
-                                "Fantasy", 0, Book.Status.READING);
+                                "Fantasy", null, Book.Status.READING);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.READING);
+                                "Fantasy", null, Book.Status.READING);
 
                 boolean same = book.sameGenre(bookExpected);
 
@@ -709,9 +734,9 @@ public class BookTest {
         @Test
         public void testsameGenre2() {
                 Book book = new Book1L("Knave and The Moon", "Rachel Gilig",
-                                "Fantasy", 0, Book.Status.READING);
+                                "Fantasy", null, Book.Status.READING);
                 Book bookExpected = new Book1L("Red Rising", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.READING);
+                                "Science-Fiction", null, Book.Status.READING);
 
                 boolean same = book.sameGenre(bookExpected);
 
@@ -724,7 +749,8 @@ public class BookTest {
          */
         @Test
         public void testsameGenre3() {
-                final int dateRead = 20260814;
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
                                 dateRead, Book.Status.READ);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
@@ -741,7 +767,8 @@ public class BookTest {
          */
         @Test
         public void testsameGenre4() {
-                final int dateRead = 20260814;
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Poppy War", "R.F. Kuang", "Fantasy",
                                 dateRead, Book.Status.READ);
                 Book bookExpected = new Book1L("Just For the Summer",
@@ -762,9 +789,10 @@ public class BookTest {
          */
         @Test
         public void testmarkRead1() {
-                final int dateRead = 20260814;
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Knave and The Moon", "Rachel Gilig",
-                                "Fantasy", 0, Book.Status.READING);
+                                "Fantasy", null, Book.Status.READING);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
                                 "Fantasy", dateRead, Book.Status.READ);
 
@@ -779,9 +807,10 @@ public class BookTest {
          */
         @Test
         public void testmarkRead2() {
-                final int dateRead = 20260814;
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Knave and The Moon", "Rachel Gilig",
-                                "Fantasy", 0, Book.Status.WANT_TO_READ);
+                                "Fantasy", null, Book.Status.WANT_TO_READ);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
                                 "Fantasy", dateRead, Book.Status.READ);
 
@@ -796,9 +825,10 @@ public class BookTest {
          */
         @Test
         public void testmarkRead3() {
-                final int dateRead = 20260814;
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Knave and The Moon", "Rachel Gilig",
-                                "Fantasy", 0, Book.Status.NOT_IN_LIST);
+                                "Fantasy", null, Book.Status.NOT_IN_LIST);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
                                 "Fantasy", dateRead, Book.Status.READ);
 
@@ -818,9 +848,9 @@ public class BookTest {
         @Test
         public void testmarkWantToRead1() {
                 Book book = new Book1L("Knave and The Moon", "Rachel Gilig",
-                                "Fantasy", 0, Book.Status.READING);
+                                "Fantasy", null, Book.Status.READING);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.WANT_TO_READ);
+                                "Fantasy", null, Book.Status.WANT_TO_READ);
 
                 book.markWantToRead();
 
@@ -832,11 +862,12 @@ public class BookTest {
          */
         @Test
         public void testmarkWantToRead2() {
-                final int dateRead = 20260814;
+                String dateFormat = "2026-05-31";
+                LocalDate dateRead = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Knave and The Moon", "Rachel Gilig",
                                 "Fantasy", dateRead, Book.Status.READ);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.WANT_TO_READ);
+                                "Fantasy", null, Book.Status.WANT_TO_READ);
 
                 book.markWantToRead();
 
@@ -850,9 +881,9 @@ public class BookTest {
         @Test
         public void testmarkWantToRead3() {
                 Book book = new Book1L("Knave and The Moon", "Rachel Gilig",
-                                "Fantasy", 0, Book.Status.NOT_IN_LIST);
+                                "Fantasy", null, Book.Status.NOT_IN_LIST);
                 Book bookExpected = new Book1L("Katabasis", "R.F. Kuang",
-                                "Fantasy", 0, Book.Status.WANT_TO_READ);
+                                "Fantasy", null, Book.Status.WANT_TO_READ);
 
                 book.markWantToRead();
 
@@ -868,7 +899,8 @@ public class BookTest {
          */
         @Test
         public void testisRead1() {
-                final int date = 20260531;
+                String dateFormat = "2026-05-31";
+                LocalDate date = LocalDate.parse(dateFormat);
                 Book book = new Book1L("Katabasis", "R.F. Kuang", "Fantasy",
                                 date, Book.Status.READ);
 
@@ -883,7 +915,8 @@ public class BookTest {
         @Test
         public void testisRead2() {
                 Book book = new Book1L("Morning Star", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.WANT_TO_READ);
+                                "Science-Fiction", null,
+                                Book.Status.WANT_TO_READ);
 
                 Boolean read = book.isRead();
 
@@ -895,8 +928,8 @@ public class BookTest {
          */
         @Test
         public void testisRead3() {
-                Book book = new Book1L("Katabasis", "R.F. Kuang", "Fantasy", 0,
-                                Book.Status.READING);
+                Book book = new Book1L("Katabasis", "R.F. Kuang", "Fantasy",
+                                null, Book.Status.READING);
 
                 Boolean read = book.isRead();
 
@@ -909,7 +942,8 @@ public class BookTest {
         @Test
         public void testisRead4() {
                 Book book = new Book1L("Morning Star", "Pierce Brown",
-                                "Science-Fiction", 0, Book.Status.NOT_IN_LIST);
+                                "Science-Fiction", null,
+                                Book.Status.NOT_IN_LIST);
 
                 Boolean read = book.isRead();
 

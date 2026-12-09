@@ -1,0 +1,260 @@
+goodreads_library_export (1)
+Title,Author,Date READ,Exclusive Shelf
+Everything was Beautiful and Nothing Hurt,Ben   Reeves,,WANT_TO_READ
+Dangerous Impulses (The Naturals Book 5),Jennifer Lynn Barnes,,READING
+"The Knave and the Moon  (The Stonewater Kingdom, #2)",Rachel Gillig,,READING
+Chinese Cinderella: The True Story of an Unwanted Daughter,Adeline Yen Mah,,READ
+"A ​Court of Silver Flames (A Court of Thorns and Roses, #5)",Sarah J. Maas,2025/04/23,READ
+My Husband's Wife,Alice Feeney,2026/05/12,READ
+"Threshing Day (The Empyrean, #3.5)",Rebecca Yarros,2026/10/26,READ
+"The ​Mirror of Infinite Endings (Once Upon a Broken Heart, #3.5)",Stephanie Garber,2026/10/20,READ
+Taipei Story,R.F. Kuang,,WANT_TO_READ
+"Golden Son (Red Rising Saga, #2)",Pierce Brown,2026/08/13,READ
+"Words of Radiance (The Stormlight Archive, #2)",Brandon Sanderson,2026/06/12,READ
+"Morning Star (Red Rising Saga, #3)",Pierce Brown,2026/09/05,READ
+"Fury Bound (The Wolves of Ruin, #2)",Sable Sorensen,2026/10/16,READ
+Your Name in the Sand,Ann Liang,,WANT_TO_READ
+"Edgedancer (The Stormlight Archive, #2.5)",Brandon Sanderson,2026/10/14,READ
+Dark Matter,Blake Crouch,2026/08/21,READ
+Project Hail Mary,Andy Weir,2026/03/27,READ
+"The Gilded Cage (The Prison Healer, #2)",Lynette Noni,2025/12/21,READ
+"One Dark Window (The Shepherd King, #1)",Rachel Gillig,2025/11/22,READ
+"Throne of the Fallen (Prince of Sin, #1)",Kerri Maniscalco,2025/10/07,READ
+I Hope This Finds You,Ann Liang,2025/08/11,READ
+Book Lovers,Emily  Henry,2025/08/05,READ
+"The Way of Kings (The Stormlight Archive, #1)",Brandon Sanderson,2026/05/31,READ
+"Rhythm of War (The Stormlight Archive, #4)",Brandon Sanderson,,READING
+"When the Moon Hatched (Moonfall, #1)",Sarah A. Parker,,READING
+"Jade City (The Green Bone Saga, #1)",Fonda Lee,,WANT_TO_READ
+"House of Earth and Blood (Crescent City, #1)",Sarah J. Maas,2026/08/21,READ
+Lady Tan's Circle of Women,Lisa See,,WANT_TO_READ
+Lessons in Chemistry,Bonnie Garmus,,WANT_TO_READ
+The Odyssey,Homer,,WANT_TO_READ
+The Great Alone,Kristin Hannah,,WANT_TO_READ
+Remarkably Bright Creatures,Shelby Van Pelt,,WANT_TO_READ
+Piranesi,Susanna Clarke,,WANT_TO_READ
+"Mile High (Windy City, #1)",Liz Tomforde,,WANT_TO_READ
+The Women,Kristin Hannah,,WANT_TO_READ
+"Oathbringer (The Stormlight Archive, #3)",Brandon Sanderson,2026/07/31,READ
+"A Court of Splintered Harmony (A Court of Thorns and Roses, #6)",Sarah J. Maas,,WANT_TO_READ
+"Dark Age (Red Rising Saga, #5)",Pierce Brown,,WANT_TO_READ
+"Light Bringer (Red Rising Saga, #6)",Pierce Brown,,WANT_TO_READ
+"Iron Gold (Red Rising Saga, #4)",Pierce Brown,,WANT_TO_READ
+"This Kingdom Will Not Kill Me (Maggie the Undying, #1)",Ilona Andrews,,WANT_TO_READ
+Our Perfect Storm,Carley Fortune,2026/08/14,READ
+Babel,R.F. Kuang,,WANT_TO_READ
+"The Midnight Train (The Midnight World, #2)",Matt Haig,,WANT_TO_READ
+"The Midnight Library (The Midnight World, #1)",Matt Haig,,WANT_TO_READ
+"Dawnshard (The Stormlight Archive, #3.5)",Brandon Sanderson,2026/08/07,READ
+Every Summer After,Carley Fortune,2026/08/04,READ
+"The Will of the Many (Hierarchy, #1)",James Islington,,WANT_TO_READ
+Circe,Madeline Miller,,WANT_TO_READ
+Yesteryear,Caro Claire Burke,,WANT_TO_READ
+The Ministry of Time,Kaliane Bradley,,WANT_TO_READ
+Sea of Tranquility,Emily St. John Mandel,,WANT_TO_READ
+Into the Blue,Emma Brodie,,WANT_TO_READ
+The Silent Patient,Alex Michaelides,,READ
+Meet Me at the Lake,Carley Fortune,2026/07/15,READ
+The Sword of Kaigen,M.L. Wang,,WANT_TO_READ
+"The Priory of the Orange Tree (The Roots of Chaos, #1)",Samantha Shannon,,WANT_TO_READ
+"One Golden Summer (Barry's Bay, #2)",Carley Fortune,,WANT_TO_READ
+The Invisible Life of Addie LaRue,V.E. Schwab,,NOT_IN_LIST
+"Dire Bound (The Wolves of Ruin, #1)",Sable Sorensen,2026/06/07,READ
+"Red Rising (Red Rising Saga, #1)",Pierce Brown,2026/06/03,READ
+"The Hero of Ages (Mistborn, #3)",Brandon Sanderson,,WANT_TO_READ
+"Mistborn: The Final Empire (Mistborn, #1)",Brandon Sanderson,,WANT_TO_READ
+"The Well of Ascension (Mistborn, #2)",Brandon Sanderson,,WANT_TO_READ
+Back to You,Ann Liang,,WANT_TO_READ
+"Wind and Truth (The Stormlight Archive, #5)",Brandon Sanderson,,WANT_TO_READ
+"Five Broken Blades (The Broken Blades, #1)",Mai Corland,,WANT_TO_READ
+"Rites of the Starling (Shield of Sparrows, #2)",Devney Perry,2026/05/21,READ
+"Seven and the Swift (Shield of Sparrows, #3)",Devney Perry,,WANT_TO_READ
+Anatomy of an Alibi,Ashley Elston,,WANT_TO_READ
+"Untitled (The Empyrean, #4)",Rebecca Yarros,,WANT_TO_READ
+"Crooked Kingdom (Six of Crows, #2)",Leigh Bardugo,,WANT_TO_READ
+"The Raven Scholar (Eternal Path Trilogy, #1)",Antonia Hodgson,,WANT_TO_READ
+"A River Enchanted (Elements of Cadence, #1)",Rebecca   Ross,,WANT_TO_READ
+The Nightingale,Kristin Hannah,,WANT_TO_READ
+Blood Over Bright Haven,M.L. Wang,,WANT_TO_READ
+"The Deal (Off-Campus, #1)",Elle Kennedy,,WANT_TO_READ
+"The Sixth Faction (The Sixth Faction, #1)",Veronica Roth,,WANT_TO_READ
+"On Wings of Blood (Bloodwing Academy, #1)",Briar Boleyn,,WANT_TO_READ
+Till Summer Do Us Part,Meghan Quinn,,WANT_TO_READ
+The Poet Empress,Shen Tao,2026/05/16,READ
+"All In (The Naturals, #3)",Jennifer Lynn Barnes,2025/06/29,READ
+"A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",Sarah J. Maas,2025/04/11,READ
+"Catching Fire (The Hunger Games, #2)",Suzanne Collins,2025/06/01,READ
+I Could Give You the Moon,Ann Liang,2026/05/04,READ
+"The Serpent and the Wings of Night (Crowns of Nyaxia, #1)",Carissa Broadbent,2026/05/11,READ
+"The Ashes & the Star-Cursed King (Crowns of Nyaxia, #2)",Carissa Broadbent,,WANT_TO_READ
+In My Dreams I Hold a Knife,Ashley Winstead,,WANT_TO_READ
+"Prince of Swords (Arcana Academy, #2)",Elise Kova,,WANT_TO_READ
+Happy Place,Emily  Henry,2026/05/06,READ
+The Correspondent,Virginia      Evans,,WANT_TO_READ
+"A Court of Forgotten Melody (A Court of Thorns and Roses, #7)",Sarah J. Maas,,WANT_TO_READ
+The Someday Garden,Ashley Poston,,WANT_TO_READ
+"Ninth House (Ninth House Trilogy, #1)",Leigh Bardugo,,WANT_TO_READ
+"Evergreen Academy (Society of Magical Botanists, #1)",Heather  Schneider,,WANT_TO_READ
+"The Jasad Heir (The Scorched Throne, #1)",Sara  Hashem,,WANT_TO_READ
+"Clockwork Angel (The Infernal Devices, #1)",Cassandra Clare,,WANT_TO_READ
+"Gild (The Plated Prisoner, #1)",Raven Kennedy,,WANT_TO_READ
+"Arcana Academy (Arcana Academy, #1)",Elise Kova,2026/04/20,READ
+"The Shadow of the Gods (The Bloodsworn Saga, #1)",John Gwynne,,WANT_TO_READ
+Wrong Place Wrong Time,Gillian McAllister,,WANT_TO_READ
+The God of the Woods,Liz    Moore,,WANT_TO_READ
+"Dune (Dune, #1)",Frank Herbert,,WANT_TO_READ
+Never Thought I'd End Up Here,Ann Liang,2026/03/18,READ
+"Say You'll Remember Me (Say You'll Remember Me, #1)",Abby Jimenez,2026/04/02,NOT_IN_LIST
+The Martian,Andy Weir,,WANT_TO_READ
+"Twisted Love (Twisted, #1)",Ana Huang,,NOT_IN_LIST
+I Hope This Doesn't Find You,Ann Liang,2025/07/15,READ
+This Time It's Real,Ann Liang,2026/03/11,READ
+I Am Not Jessica Chen,Ann Liang,,WANT_TO_READ
+Katabasis,R.F. Kuang,2026/03/04,READ
+"The Atlas Six (The Atlas, #1)",Olivie Blake,,WANT_TO_READ
+An Academy for Liars,Alexis  Henderson,,WANT_TO_READ
+"The Rose Bargain (The Rose Bargain, #1)",Sasha Peyton Smith,,WANT_TO_READ
+Wild Dark Shore,Charlotte McConaghy,,WANT_TO_READ
+"Rebel Witch (The Crimson Moth, #2)",Kristen Ciccarelli,2026/02/05,READ
+"Heartless Hunter (The Crimson Moth, #1)",Kristen Ciccarelli,2026/02/04,READ
+"Truly, Devious (Truly Devious, #1)",Maureen Johnson,,WANT_TO_READ
+The Reappearance of Rachel Price,Holly  Jackson,,WANT_TO_READ
+As Bad Luck Would Have It,Rachel Gillig,,WANT_TO_READ
+"Shield of Sparrows (Shield of Sparrows, #1)",Devney Perry,2026/01/05,READ
+To Dream in Darkness,Ann Liang,,WANT_TO_READ
+The Wedding People,Alison Espach,,WANT_TO_READ
+"Just for the Summer (Part of Your World, #3)",Abby Jimenez,2025/12/13,READ
+"The Knight and the Moth (The Stonewater Kingdom, #1)",Rachel Gillig,2025/12/25,READ
+The Lost Life of Sylvia Song,Ann Liang,,WANT_TO_READ
+"The Night We Met (Say You'll Remember Me, #2)",Abby Jimenez,,WANT_TO_READ
+"Two Twisted Crowns (The Shepherd King, #2)",Rachel Gillig,2025/11/27,READ
+"Fearful (The Powerless Trilogy, #3.5)",Lauren  Roberts,2025/11/11,READ
+"Twelve (The Naturals, #4.5)",Jennifer Lynn Barnes,2025/09/30,READ
+"Fourth Wing (The Empyrean, #1)",Rebecca Yarros,2025/04/26,READ
+"Heart of the Sun Warrior (The Celestial Kingdom, #2)",Sue Lynn Tan,,WANT_TO_READ
+The Summer of Broken Rules,K.L. Walther,,WANT_TO_READ
+What We Can Know,Ian McEwan,,WANT_TO_READ
+"The Poppy War (The Poppy War, #1)",R.F. Kuang,,WANT_TO_READ
+"The Housemaid is Watching (The Housemaid, #3)",Freida McFadden,2025/08/17,READ
+"The Housemaid's Secret (The Housemaid, #2)",Freida McFadden,2025/08/14,READ
+Between Shades of Gray,Ruta Sepetys,,READ
+"Part of Your World (Part of Your World, #1)",Abby Jimenez,,WANT_TO_READ
+"A Game of Thrones (A Song of Ice and Fire, #1)",George R.R. Martin,,WANT_TO_READ
+"Dance of Thieves (Dance of Thieves, #1)",Mary E. Pearson,,WANT_TO_READ
+"Daughter of the Moon Goddess (The Celestial Kingdom, #1)",Sue Lynn Tan,2025/08/11,READ
+"A Good Girl's Guide to Murder (A Good Girl's Guide to Murder, #1)",Holly  Jackson,,READ
+"Harry Potter and the Deathly Hallows (Harry Potter, #7)",J.K. Rowling,,READ
+"Harry Potter and the Half-Blood Prince (Harry Potter, #6)",J.K. Rowling,,READ
+"Harry Potter and the Order of the Phoenix (Harry Potter, #5)",J.K. Rowling,,READ
+"Harry Potter and the Goblet of Fire (Harry Potter, #4)",J.K. Rowling,,READ
+"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)",J.K. Rowling,,READ
+"Harry Potter and the Chamber of Secrets (Harry Potter, #2)",J.K. Rowling,,READ
+"Harry Potter and the Philosopher's Stone (Harry Potter, #1)",J.K. Rowling,,READ
+A Song to Drown Rivers,Ann Liang,2025/08/09,READ
+"Wild Love (Rose Hill, #1)",Elsie Silver,,WANT_TO_READ
+Beach READ,Emily  Henry,2025/08/05,READ
+Monday's Not Coming,Tiffany D. Jackson,,WANT_TO_READ
+"Never Ever After (Never Ever After, #1)",Sue Lynn Tan,,WANT_TO_READ
+"The Blood Traitor (The Prison Healer, #3)",Lynette Noni,,WANT_TO_READ
+"Kingdom of Ash (Throne of Glass, #7)",Sarah J. Maas,2025/07/21,READ
+"The Inheritance Games (The Inheritance Games, #1)",Jennifer Lynn Barnes,,READ
+"The Housemaid (The Housemaid, #1)",Freida McFadden,,READ
+The Girl on the Train,Paula Hawkins,2025/01/15,READ
+"A Court of Mist and Fury (A Court of Thorns and Roses, #2)",Sarah J. Maas,2025/04/09,READ
+"Killer Instinct (The Naturals, #2)",Jennifer Lynn Barnes,2025/03/30,READ
+"The Naturals (The Naturals, #1)",Jennifer Lynn Barnes,2025/03/25,READ
+"Onyx Storm (The Empyrean, #3)",Rebecca Yarros,2025/05/06,READ
+"Iron Flame (The Empyrean, #2)",Rebecca Yarros,2025/05/02,READ
+"Fearless (The Powerless Trilogy, #3)",Lauren  Roberts,2025/05/20,READ
+"Crown of Midnight (Throne of Glass, #2)",Sarah J. Maas,2025/06/10,READ
+"Empire of Storms (Throne of Glass, #5)",Sarah J. Maas,2025/06/22,READ
+"The Prison Healer (The Prison Healer, #1)",Lynette Noni,2025/07/05,READ
+"Bad Blood (The Naturals, #4)",Jennifer Lynn Barnes,2025/07/14,READ
+Never Lie,Freida McFadden,2025/07/24,READ
+"Tower of Dawn (Throne of Glass, #6)",Sarah J. Maas,2025/06/25,READ
+People We Meet on Vacation,Emily  Henry,,WANT_TO_READ
+"If He Had Been with Me (If He Had Been with Me, #1)",Laura Nowlin,,WANT_TO_READ
+Little Women,Louisa May Alcott,,READ
+"It's Not Summer Without You (Summer, #2)",Jenny Han,2024/09/14,READ
+"We’ll Always Have Summer (The Summer I Turned Pretty, #3)",Jenny Han,2024/09/17,READ
+"The Summer I Turned Pretty (The Summer I Turned Pretty, #1)",Jenny Han,2024/09/10,READ
+"Keeping 13 (Boys of Tommen, #2)",Chloe Walsh,2025/07/12,READ
+Murder in the Family,Cara Hunter,,READ
+Never Let Me Go,Kazuo Ishiguro,2025/02/26,READ
+The Ballad of Never After (Once Upon a Broken Heart #2),Stephanie Garber,2025/05/24,READ
+"The Assassin's Blade (Throne of Glass, #0.1-0.5)",Sarah J. Maas,2025/06/12,READ
+"Sunrise on the Reaping (The Hunger Games, #0.5)",Suzanne Collins,2025/07/02,READ
+"Binding 13 (Boys of Tommen, #1)",Chloe Walsh,2025/07/08,READ
+The Fault in Our Stars,John  Green,,READ
+Funny Story,Emily  Henry,2025/07/13,READ
+"Releasing 10 (Boys of Tommen, #6)",Chloe Walsh,,WANT_TO_READ
+"Taming 7 (Boys of Tommen, #5)",Chloe Walsh,,WANT_TO_READ
+"Redeeming 6 (Boys of Tommen, #4)",Chloe Walsh,,WANT_TO_READ
+"Saving 6 (Boys of Tommen, #3)",Chloe Walsh,,WANT_TO_READ
+"Divine Rivals (Letters of Enchantment, #1)",Rebecca   Ross,,WANT_TO_READ
+And Then There Were None,Agatha Christie,,WANT_TO_READ
+"Dungeons and Drama (Gaming and Romance, #1)",Kristy Boyce,,WANT_TO_READ
+If You Could See the Sun,Ann Liang,2025/03/22,READ
+"Queen of Shadows (Throne of Glass, #4)",Sarah J. Maas,2025/06/17,READ
+Great Big Beautiful Life,Emily  Henry,,WANT_TO_READ
+"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,,WANT_TO_READ
+"Six of Crows (Six of Crows, #1)",Leigh Bardugo,,WANT_TO_READ
+"Spark of the Everflame (Kindred's Curse, #1)",Penn Cole,,WANT_TO_READ
+"Blood & Betrayals (Avalon University, #1)",Jeanette Rose,,WANT_TO_READ
+"Divergent (Divergent, #1)",Veronica Roth,,WANT_TO_READ
+We Were Liars,E. Lockhart,,WANT_TO_READ
+The Crash,Freida McFadden,,WANT_TO_READ
+Pachinko,Min Jin Lee,,WANT_TO_READ
+The Diary of a Young Girl,Anne Frank,,READ
+Pride and Prejudice,Jane Austen,,WANT_TO_READ
+"The Red Queen (The Plantagenet and Tudor Novels, #4)",Philippa Gregory,,READ
+"Powerful (The Powerless Trilogy, #1.5)",Lauren  Roberts,,WANT_TO_READ
+"Glow of the Everflame (Kindred's Curse, #2)",Penn Cole,,WANT_TO_READ
+"You've Reached Sam (You've Reached Sam, #1)",Dustin Thao,,WANT_TO_READ
+"Heir of Fire (Throne of Glass, #3)",Sarah J. Maas,2025/06/14,READ
+"The Last Thing He Told Me (Hannah Hall, #1)",Laura Dave,,WANT_TO_READ
+"Silver Elite (Silver Elite, #1)",Dani Francis,,WANT_TO_READ
+"Mockingjay (The Hunger Games, #3)",Suzanne Collins,2025/06/14,READ
+"First-Time Caller (Heartstrings, #1)",B.K. Borison,,WANT_TO_READ
+The Seven Husbands of Evelyn Hugo,Taylor Jenkins Reid,,WANT_TO_READ
+The Woman in the Cabin,Becca Day,,WANT_TO_READ
+"Throne of Glass (Throne of Glass, #1)",Sarah J. Maas,2025/06/04,READ
+"Powerless (The Powerless Trilogy, #1)",Lauren  Roberts,2025/05/17,READ
+"Better Than the Movies (Better Than the Movies, #1)",Lynn Painter,2025/05/27,READ
+"A Curse for True Love (Once Upon a Broken Heart, #3)",Stephanie Garber,2025/05/26,READ
+"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,2025/05/27,READ
+"Shadow and Bone (Shadow and Bone, #1)",Leigh Bardugo,,WANT_TO_READ
+The Great Gatsby,F. Scott Fitzgerald,,READ
+"The Brothers Hawthorne (The Inheritance Games, #4)",Jennifer Lynn Barnes,,WANT_TO_READ
+The Intruder,Freida McFadden,,WANT_TO_READ
+"The Shadows Between Us (The Stathos Sisters, #1)",Tricia Levenseller,,WANT_TO_READ
+"Once Upon a Broken Heart (Once Upon a Broken Heart, #1)",Stephanie Garber,2025/05/23,READ
+Five Survive,Holly  Jackson,,WANT_TO_READ
+"Assistant to the Villain (Assistant to the Villain, #1)",Hannah Nicole Maehrer,,WANT_TO_READ
+"Reckless (The Powerless Trilogy, #2)",Lauren  Roberts,2025/05/18,READ
+Gone Girl,Gillian Flynn,,WANT_TO_READ
+"To All the Boys I've Loved Before (To All the Boys I've Loved Before, #1)",Jenny Han,,READ
+Not Quite Dead Yet,Holly  Jackson,,WANT_TO_READ
+The Dead Guy Next Door (Riley Thorn #1),Lucy Score,,WANT_TO_READ
+All the Light We Cannot See,Anthony Doerr,,WANT_TO_READ
+"Wonder (Wonder, #1)",R.J. Palacio,,READ
+"The Viscount Who Loved Me (Bridgertons, #2)",Julia Quinn,2024/10/03,READ
+"The Duke and I (Bridgertons, #1)",Julia Quinn,2024/09/27,READ
+Then She Was Gone,Lisa Jewell,,READ
+"It Ends with Us (It Ends with Us, #1)",Colleen Hoover,,READ
+None of This Is True,Lisa Jewell,,WANT_TO_READ
+Verity,Colleen Hoover,,READ
+Ugly Love,Colleen Hoover,,READ
+"A Court of Frost and Starlight (A Court of Thorns and Roses, #4)",Sarah J. Maas,2025/04/14,READ
+"A Court of Thorns and Roses (A Court of Thorns and Roses, #1)",Sarah J. Maas,2025/04/06,READ
+Malibu Rising,Taylor Jenkins Reid,,READ
+"The Spanish Love Deception (Love Deception, #1)",Elena  Armas,,READ
+"The Hawthorne Legacy (The Inheritance Games, #2)",Jennifer Lynn Barnes,,READ
+"One of Us Is Lying (One of Us is Lying, #1)",Karen M. McManus,,READ
+"The Final Gambit (The Inheritance Games, #3)",Jennifer Lynn Barnes,,READ
+Salt to the Sea,Ruta Sepetys,,WANT_TO_READ
+"Good Girl, Bad Blood (A Good Girl's Guide to Murder, #2)",Holly  Jackson,,READ
+Hidden Pictures,Jason Rekulak,,WANT_TO_READ
+"Red Queen (Red Queen, #1)",Victoria Aveyard,,WANT_TO_READ
+Our Little Lies,Sue Watson,,WANT_TO_READ
+"As Good As Dead (A Good Girl's Guide to Murder, #3)",Holly  Jackson,,WANT_TO_READ
